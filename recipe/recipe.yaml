@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.38.2"
+  version: "0.38.3"
 
 package:
   name: pyhanko
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyhanko/pyhanko-${{ version }}.tar.gz
-  sha256: 2c18ab33367ee8df2df81637a2a321951d769ed7194d9c5aa04a5b5041c33d82
+  sha256: 4d3b9d5ecffc35ff7f16abc166e58a16e780b4c636227aa91e9ddd13e68d17c4
 
 build:
   number: 0
